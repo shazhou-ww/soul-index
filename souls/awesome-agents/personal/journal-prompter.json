@@ -1,0 +1,14 @@
+{
+  "name": ":writing_hand: Journal Prompter - Prompts That Go Deeper Than \"What Are You Grateful For?\"",
+  "description": "> Generates personalized daily journaling prompts based on your goals, mood, and reflection style.",
+  "language": "en",
+  "category": "personal",
+  "tags": [
+    "personal"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/personal/journal-prompter",
+  "identifier": "agents/personal/journal-prompter",
+  "author": "mergisi",
+  "license": "MIT"
+}

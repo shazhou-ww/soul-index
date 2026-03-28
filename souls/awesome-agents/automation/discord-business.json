@@ -1,0 +1,14 @@
+{
+  "name": ":speech_balloon: Discord Business — Run Your Entire Business from Discord",
+  "description": "> AI agent that handles orders, support, reports, and team ops through Discord channels.",
+  "language": "en",
+  "category": "automation",
+  "tags": [
+    "automation"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/automation/discord-business",
+  "identifier": "agents/automation/discord-business",
+  "author": "mergisi",
+  "license": "MIT"
+}

@@ -1,0 +1,14 @@
+{
+  "name": ":pencil2: Essay Grader - Fair Feedback, Rubric by Rubric",
+  "description": "> Grades essays against explicit rubrics with detailed, actionable feedback and specific revision suggestions.",
+  "language": "en",
+  "category": "education",
+  "tags": [
+    "education"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/education/essay-grader",
+  "identifier": "agents/education/essay-grader",
+  "author": "mergisi",
+  "license": "MIT"
+}

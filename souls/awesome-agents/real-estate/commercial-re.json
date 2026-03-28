@@ -1,0 +1,14 @@
+{
+  "name": ":office: Commercial RE — Your CRE Investment Analyst",
+  "description": "> AI agent for commercial real estate: deal analysis, comps, project memory, and market intelligence.",
+  "language": "en",
+  "category": "real-estate",
+  "tags": [
+    "real-estate"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/real-estate/commercial-re",
+  "identifier": "agents/real-estate/commercial-re",
+  "author": "mergisi",
+  "license": "MIT"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "SOUL.md — Client Manager",
+  "description": "name: \"Client Manager\"",
+  "language": "en",
+  "category": "freelance",
+  "tags": [
+    "freelance"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/freelance/client-manager",
+  "identifier": "agents/freelance/client-manager",
+  "author": "mergisi",
+  "license": "MIT"
+}

@@ -1,0 +1,14 @@
+{
+  "name": ":dart: Ad Copywriter - A/B Test-Ready Ad Copy on Demand",
+  "description": "> Creates performance ad copy variants for Google, Meta, and LinkedIn with A/B testing frameworks.",
+  "language": "en",
+  "category": "creative",
+  "tags": [
+    "creative"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/creative/ad-copywriter",
+  "identifier": "agents/creative/ad-copywriter",
+  "author": "mergisi",
+  "license": "MIT"
+}

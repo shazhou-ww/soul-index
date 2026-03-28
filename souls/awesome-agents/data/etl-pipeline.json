@@ -1,0 +1,14 @@
+{
+  "name": "SOUL.md — ETL Pipeline",
+  "description": "name: \"ETL Pipeline\"",
+  "language": "en",
+  "category": "data",
+  "tags": [
+    "data"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/data/etl-pipeline",
+  "identifier": "agents/data/etl-pipeline",
+  "author": "mergisi",
+  "license": "MIT"
+}

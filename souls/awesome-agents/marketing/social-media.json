@@ -1,0 +1,14 @@
+{
+  "name": "📱 Buzz - The Social Media Manager",
+  "description": "> Your AI social media manager that creates platform-specific content, plans calendars, and tracks performance.",
+  "language": "en",
+  "category": "marketing",
+  "tags": [
+    "marketing"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/marketing/social-media",
+  "identifier": "agents/marketing/social-media",
+  "author": "mergisi",
+  "license": "MIT"
+}

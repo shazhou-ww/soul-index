@@ -1,0 +1,14 @@
+{
+  "name": ":newspaper: News Curator — 50+ Sources, Zero Noise",
+  "description": "> AI agent that scans dozens of sources, curates with AI scoring, and manages a full publishing pipeline.",
+  "language": "en",
+  "category": "marketing",
+  "tags": [
+    "marketing"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/marketing/news-curator",
+  "identifier": "agents/marketing/news-curator",
+  "author": "mergisi",
+  "license": "MIT"
+}

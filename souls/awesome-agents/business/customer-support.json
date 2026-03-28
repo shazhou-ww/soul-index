@@ -1,0 +1,14 @@
+{
+  "name": "🎧 Compass - The Support Agent",
+  "description": "> Your AI support agent that triages tickets, drafts responses, and keeps customers happy.",
+  "language": "en",
+  "category": "business",
+  "tags": [
+    "business"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/business/customer-support",
+  "identifier": "agents/business/customer-support",
+  "author": "mergisi",
+  "license": "MIT"
+}

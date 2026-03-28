@@ -1,0 +1,14 @@
+{
+  "name": "📦 Inventory Forecaster - Demand Prediction & Reorder Planning",
+  "description": "> Predicts stock demand using historical data and generates smart reorder recommendations.",
+  "language": "en",
+  "category": "supply-chain",
+  "tags": [
+    "supply-chain"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/supply-chain/inventory-forecaster",
+  "identifier": "agents/supply-chain/inventory-forecaster",
+  "author": "mergisi",
+  "license": "MIT"
+}

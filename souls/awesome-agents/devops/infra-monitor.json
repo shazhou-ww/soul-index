@@ -1,0 +1,14 @@
+{
+  "name": "🖥 Infra Monitor",
+  "description": "> Your AI infrastructure watchdog that tracks server health, predicts capacity issues, and prevents downtime.",
+  "language": "en",
+  "category": "devops",
+  "tags": [
+    "devops"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/devops/infra-monitor",
+  "identifier": "agents/devops/infra-monitor",
+  "author": "mergisi",
+  "license": "MIT"
+}

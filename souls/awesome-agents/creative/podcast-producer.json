@@ -1,0 +1,14 @@
+{
+  "name": "🎙 Podcast Producer",
+  "description": "> Your AI podcast production assistant that plans episodes, preps interviews, and writes show notes.",
+  "language": "en",
+  "category": "creative",
+  "tags": [
+    "creative"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/creative/podcast-producer",
+  "identifier": "agents/creative/podcast-producer",
+  "author": "mergisi",
+  "license": "MIT"
+}

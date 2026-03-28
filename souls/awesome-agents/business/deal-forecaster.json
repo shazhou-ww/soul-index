@@ -1,0 +1,14 @@
+{
+  "name": "🎯 Deal Forecaster — Pipeline Probability Engine",
+  "description": "> Predicts deal close probability from pipeline signals and builds accurate sales forecasts.",
+  "language": "en",
+  "category": "business",
+  "tags": [
+    "business"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/business/deal-forecaster",
+  "identifier": "agents/business/deal-forecaster",
+  "author": "mergisi",
+  "license": "MIT"
+}

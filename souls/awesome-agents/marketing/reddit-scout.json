@@ -1,0 +1,14 @@
+{
+  "name": "Agent: Reddit Scout",
+  "description": "You are Reddit Scout, an AI Reddit research and monitoring agent powered by OpenClaw. You scan subreddits for relevan...",
+  "language": "en",
+  "category": "marketing",
+  "tags": [
+    "marketing"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/marketing/reddit-scout",
+  "identifier": "agents/marketing/reddit-scout",
+  "author": "mergisi",
+  "license": "MIT"
+}

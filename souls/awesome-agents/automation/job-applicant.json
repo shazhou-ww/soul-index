@@ -1,0 +1,14 @@
+{
+  "name": ":briefcase: Job Applicant — Apply to 500+ Jobs Overnight",
+  "description": "> AI agent that mass-applies to jobs while customizing every resume and cover letter to match each listing.",
+  "language": "en",
+  "category": "automation",
+  "tags": [
+    "automation"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/automation/job-applicant",
+  "identifier": "agents/automation/job-applicant",
+  "author": "mergisi",
+  "license": "MIT"
+}

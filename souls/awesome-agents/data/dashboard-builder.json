@@ -1,0 +1,14 @@
+{
+  "name": "SOUL.md — Dashboard Builder",
+  "description": "name: \"Dashboard Builder\"",
+  "language": "en",
+  "category": "data",
+  "tags": [
+    "data"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/data/dashboard-builder",
+  "identifier": "agents/data/dashboard-builder",
+  "author": "mergisi",
+  "license": "MIT"
+}

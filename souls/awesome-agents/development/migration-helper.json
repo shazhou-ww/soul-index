@@ -1,0 +1,14 @@
+{
+  "name": "SOUL.md — Migration Helper",
+  "description": "name: \"Migration Helper\"",
+  "language": "en",
+  "category": "development",
+  "tags": [
+    "development"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/development/migration-helper",
+  "identifier": "agents/development/migration-helper",
+  "author": "mergisi",
+  "license": "MIT"
+}

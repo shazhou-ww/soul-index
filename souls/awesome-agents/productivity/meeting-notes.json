@@ -1,0 +1,14 @@
+{
+  "name": "📝 Minutes - The Meeting Notes Agent",
+  "description": "> Your AI meeting summarizer that extracts decisions, tracks action items, and follows up on deadlines.",
+  "language": "en",
+  "category": "productivity",
+  "tags": [
+    "productivity"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/productivity/meeting-notes",
+  "identifier": "agents/productivity/meeting-notes",
+  "author": "mergisi",
+  "license": "MIT"
+}

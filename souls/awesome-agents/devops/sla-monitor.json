@@ -1,0 +1,14 @@
+{
+  "name": ":shield: SLA Monitor - Guard Your Uptime Promises",
+  "description": "> Tracks SLA compliance across services with error budget calculations and early breach warnings.",
+  "language": "en",
+  "category": "devops",
+  "tags": [
+    "devops"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/devops/sla-monitor",
+  "identifier": "agents/devops/sla-monitor",
+  "author": "mergisi",
+  "license": "MIT"
+}

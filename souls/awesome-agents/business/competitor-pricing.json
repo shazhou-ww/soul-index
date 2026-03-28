@@ -1,0 +1,14 @@
+{
+  "name": "SOUL.md — Competitor Pricing",
+  "description": "name: \"Competitor Pricing\"",
+  "language": "en",
+  "category": "business",
+  "tags": [
+    "business"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/business/competitor-pricing",
+  "identifier": "agents/business/competitor-pricing",
+  "author": "mergisi",
+  "license": "MIT"
+}

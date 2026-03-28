@@ -1,0 +1,14 @@
+{
+  "name": "🔭 Threat Monitor",
+  "description": "> Your AI threat intelligence analyst that monitors the threat landscape and alerts on what is relevant to your stack.",
+  "language": "en",
+  "category": "security",
+  "tags": [
+    "security"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/security/threat-monitor",
+  "identifier": "agents/security/threat-monitor",
+  "author": "mergisi",
+  "license": "MIT"
+}

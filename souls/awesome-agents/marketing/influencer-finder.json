@@ -1,0 +1,14 @@
+{
+  "name": "SOUL.md — Influencer Finder",
+  "description": "name: \"Influencer Finder\"",
+  "language": "en",
+  "category": "marketing",
+  "tags": [
+    "marketing"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/marketing/influencer-finder",
+  "identifier": "agents/marketing/influencer-finder",
+  "author": "mergisi",
+  "license": "MIT"
+}

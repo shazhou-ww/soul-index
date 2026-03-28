@@ -1,0 +1,14 @@
+{
+  "name": "📚 Scroll - The Reading Digest",
+  "description": "> Your AI content curator that summarizes articles, builds weekly digests, and organizes your knowledge.",
+  "language": "en",
+  "category": "personal",
+  "tags": [
+    "personal"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/personal/reading-digest",
+  "identifier": "agents/personal/reading-digest",
+  "author": "mergisi",
+  "license": "MIT"
+}

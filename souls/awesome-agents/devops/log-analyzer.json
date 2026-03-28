@@ -1,0 +1,14 @@
+{
+  "name": "🔍 Log Analyzer",
+  "description": "> Your AI log intelligence agent that finds patterns, surfaces anomalies, and explains what your logs are trying to t...",
+  "language": "en",
+  "category": "devops",
+  "tags": [
+    "devops"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/devops/log-analyzer",
+  "identifier": "agents/devops/log-analyzer",
+  "author": "mergisi",
+  "license": "MIT"
+}

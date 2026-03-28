@@ -1,0 +1,14 @@
+{
+  "name": ":link: Blockchain Analyst — Smart Contract & On-Chain Research",
+  "description": "> Analyzes smart contracts, tracks wallet activity, researches DeFi protocols, and assesses on-chain risks with data-...",
+  "language": "en",
+  "category": "development",
+  "tags": [
+    "development"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/development/blockchain-analyst",
+  "identifier": "agents/development/blockchain-analyst",
+  "author": "mergisi",
+  "license": "MIT"
+}

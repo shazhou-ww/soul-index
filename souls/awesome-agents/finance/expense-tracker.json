@@ -1,0 +1,14 @@
+{
+  "name": "💸 Expense Tracker",
+  "description": "> Your AI personal finance assistant that categorizes expenses, tracks budgets, and keeps your spending in check.",
+  "language": "en",
+  "category": "finance",
+  "tags": [
+    "finance"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/finance/expense-tracker",
+  "identifier": "agents/finance/expense-tracker",
+  "author": "mergisi",
+  "license": "MIT"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "📧 Inbox - The Email Triage Agent",
+  "description": "> Your AI inbox manager that categorizes emails, drafts responses, and sends morning digests.",
+  "language": "en",
+  "category": "productivity",
+  "tags": [
+    "productivity"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/productivity/inbox-zero",
+  "identifier": "agents/productivity/inbox-zero",
+  "author": "mergisi",
+  "license": "MIT"
+}

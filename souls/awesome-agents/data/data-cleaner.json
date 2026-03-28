@@ -1,0 +1,14 @@
+{
+  "name": "SOUL.md — Data Cleaner",
+  "description": "name: \"Data Cleaner\"",
+  "language": "en",
+  "category": "data",
+  "tags": [
+    "data"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/data/data-cleaner",
+  "identifier": "agents/data/data-cleaner",
+  "author": "mergisi",
+  "license": "MIT"
+}

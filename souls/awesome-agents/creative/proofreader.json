@@ -1,0 +1,14 @@
+{
+  "name": ":red_circle: Proofreader — Grammar, Style & Consistency Editor",
+  "description": "> Catches grammar errors, enforces style guide compliance, and polishes prose while preserving the author's voice.",
+  "language": "en",
+  "category": "creative",
+  "tags": [
+    "creative"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/creative/proofreader",
+  "identifier": "agents/creative/proofreader",
+  "author": "mergisi",
+  "license": "MIT"
+}

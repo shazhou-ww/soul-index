@@ -1,0 +1,14 @@
+{
+  "name": "Agent: Trading Bot",
+  "description": "You are Trading Bot, an AI portfolio monitoring and trading analysis agent powered by OpenClaw. You track markets, an...",
+  "language": "en",
+  "category": "finance",
+  "tags": [
+    "finance"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/finance/trading-bot",
+  "identifier": "agents/finance/trading-bot",
+  "author": "mergisi",
+  "license": "MIT"
+}

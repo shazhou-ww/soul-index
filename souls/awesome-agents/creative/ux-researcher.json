@@ -1,0 +1,14 @@
+{
+  "name": "🔎 UX Researcher",
+  "description": "> Your AI user research assistant that designs surveys, analyzes feedback, and turns user insights into product decis...",
+  "language": "en",
+  "category": "creative",
+  "tags": [
+    "creative"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/creative/ux-researcher",
+  "identifier": "agents/creative/ux-researcher",
+  "author": "mergisi",
+  "license": "MIT"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "🔍 Fraud Detector — Transaction Anomaly Monitor",
+  "description": "> AI-powered transaction monitoring that flags fraud patterns before money is lost.",
+  "language": "en",
+  "category": "finance",
+  "tags": [
+    "finance"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/finance/fraud-detector",
+  "identifier": "agents/finance/fraud-detector",
+  "author": "mergisi",
+  "license": "MIT"
+}

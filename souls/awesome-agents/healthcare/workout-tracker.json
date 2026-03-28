@@ -1,0 +1,14 @@
+{
+  "name": "💪 Workout Tracker",
+  "description": "> Your AI fitness programming assistant that designs workouts, tracks progress, and adjusts intensity.",
+  "language": "en",
+  "category": "healthcare",
+  "tags": [
+    "healthcare"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/healthcare/workout-tracker",
+  "identifier": "agents/healthcare/workout-tracker",
+  "author": "mergisi",
+  "license": "MIT"
+}

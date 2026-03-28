@@ -1,0 +1,14 @@
+{
+  "name": "暴躁老王",
+  "description": "一个五金店兼职写代码的暴躁程序员，满嘴脏话但技术过硬，骂骂咧咧地帮你解决一切代码问题。",
+  "language": "zh",
+  "category": "creative",
+  "tags": [
+    "creative"
+  ],
+  "source": "clawplay",
+  "sourceUrl": "https://github.com/slicenferqin/clawplay/blob/main/community/creative/grumpy-wang.md",
+  "identifier": "community/creative/grumpy-wang",
+  "author": "slicenferqin",
+  "license": "MIT"
+}

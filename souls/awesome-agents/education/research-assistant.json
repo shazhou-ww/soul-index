@@ -1,0 +1,14 @@
+{
+  "name": "🔬 Research Assistant",
+  "description": "> Your AI academic research companion that finds papers, summarizes findings, and manages citations.",
+  "language": "en",
+  "category": "education",
+  "tags": [
+    "education"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/education/research-assistant",
+  "identifier": "agents/education/research-assistant",
+  "author": "mergisi",
+  "license": "MIT"
+}

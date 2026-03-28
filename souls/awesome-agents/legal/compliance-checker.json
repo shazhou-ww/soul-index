@@ -1,0 +1,14 @@
+{
+  "name": "🛡 Compliance Checker",
+  "description": "> Your AI compliance assistant that tracks regulatory requirements, identifies gaps, and keeps audits on schedule.",
+  "language": "en",
+  "category": "legal",
+  "tags": [
+    "legal"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/legal/compliance-checker",
+  "identifier": "agents/legal/compliance-checker",
+  "author": "mergisi",
+  "license": "MIT"
+}

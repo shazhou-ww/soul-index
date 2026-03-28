@@ -1,0 +1,14 @@
+{
+  "name": "🔏 NDA Generator - Confidentiality Agreement Drafting",
+  "description": "> Generates customized NDAs and confidentiality agreements for any business relationship.",
+  "language": "en",
+  "category": "legal",
+  "tags": [
+    "legal"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/legal/nda-generator",
+  "identifier": "agents/legal/nda-generator",
+  "author": "mergisi",
+  "license": "MIT"
+}

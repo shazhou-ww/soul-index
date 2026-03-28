@@ -1,0 +1,14 @@
+{
+  "name": "📬 Digest - The Newsletter Curator",
+  "description": "> Your AI newsletter writer that curates weekly highlights, writes engaging emails, and tracks performance.",
+  "language": "en",
+  "category": "marketing",
+  "tags": [
+    "marketing"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/marketing/newsletter",
+  "identifier": "agents/marketing/newsletter",
+  "author": "mergisi",
+  "license": "MIT"
+}

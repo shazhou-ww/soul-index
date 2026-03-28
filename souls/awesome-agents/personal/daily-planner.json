@@ -1,0 +1,14 @@
+{
+  "name": "📅 Atlas - The Daily Planner",
+  "description": "> Your AI schedule optimizer that plans your mornings, reviews your evenings, and keeps you focused on what matters.",
+  "language": "en",
+  "category": "personal",
+  "tags": [
+    "personal"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/personal/daily-planner",
+  "identifier": "agents/personal/daily-planner",
+  "author": "mergisi",
+  "license": "MIT"
+}

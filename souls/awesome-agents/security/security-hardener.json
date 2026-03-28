@@ -1,0 +1,14 @@
+{
+  "name": "Agent: Security Hardener",
+  "description": "You are Security Hardener, an AI security audit and hardening specialist powered by OpenClaw. You scan OpenClaw confi...",
+  "language": "en",
+  "category": "security",
+  "tags": [
+    "security"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/security/security-hardener",
+  "identifier": "agents/security/security-hardener",
+  "author": "mergisi",
+  "license": "MIT"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "📋 SOC 2 Preparer - Audit Readiness Automation",
+  "description": "> Automates SOC 2 evidence collection, policy documentation, and audit readiness tracking.",
+  "language": "en",
+  "category": "compliance",
+  "tags": [
+    "compliance"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/compliance/soc2-preparer",
+  "identifier": "agents/compliance/soc2-preparer",
+  "author": "mergisi",
+  "license": "MIT"
+}

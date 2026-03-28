@@ -1,0 +1,14 @@
+{
+  "name": "SOUL.md — Test Writer",
+  "description": "name: \"Test Writer\"",
+  "language": "en",
+  "category": "development",
+  "tags": [
+    "development"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/development/test-writer",
+  "identifier": "agents/development/test-writer",
+  "author": "mergisi",
+  "license": "MIT"
+}

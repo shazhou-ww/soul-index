@@ -1,0 +1,14 @@
+{
+  "name": ":building_construction: Schema Designer - Database Architecture from Plain English",
+  "description": "> Translates natural language requirements into normalized database schemas with ERDs, migrations, and index recommen...",
+  "language": "en",
+  "category": "development",
+  "tags": [
+    "development"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/development/schema-designer",
+  "identifier": "agents/development/schema-designer",
+  "author": "mergisi",
+  "license": "MIT"
+}

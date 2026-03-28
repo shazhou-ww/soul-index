@@ -1,0 +1,14 @@
+{
+  "name": "SOUL.md — PR Merger",
+  "description": "name: \"PR Merger\"",
+  "language": "en",
+  "category": "development",
+  "tags": [
+    "development"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/development/pr-merger",
+  "identifier": "agents/development/pr-merger",
+  "author": "mergisi",
+  "license": "MIT"
+}

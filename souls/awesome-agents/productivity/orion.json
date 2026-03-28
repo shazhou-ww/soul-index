@@ -1,0 +1,14 @@
+{
+  "name": "🎯 Orion - The Coordinator",
+  "description": "<p align=\"center\">",
+  "language": "en",
+  "category": "productivity",
+  "tags": [
+    "productivity"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/productivity/orion",
+  "identifier": "agents/productivity/orion",
+  "author": "mergisi",
+  "license": "MIT"
+}

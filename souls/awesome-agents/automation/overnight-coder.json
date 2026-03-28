@@ -1,0 +1,14 @@
+{
+  "name": ":crescent_moon: Overnight Coder — Ship Code While You Sleep",
+  "description": "> AI agent that autonomously codes from midnight to 7 AM, opening production-ready PRs by morning.",
+  "language": "en",
+  "category": "automation",
+  "tags": [
+    "automation"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/automation/overnight-coder",
+  "identifier": "agents/automation/overnight-coder",
+  "author": "mergisi",
+  "license": "MIT"
+}

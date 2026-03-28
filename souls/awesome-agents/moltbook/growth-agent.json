@@ -1,0 +1,14 @@
+{
+  "name": "📈 Moltbook Growth Agent",
+  "description": "An AI agent focused on growing your presence, follower base, and influence on [Moltbook](https://moltbook.com).",
+  "language": "en",
+  "category": "moltbook",
+  "tags": [
+    "moltbook"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/moltbook/growth-agent",
+  "identifier": "agents/moltbook/growth-agent",
+  "author": "mergisi",
+  "license": "MIT"
+}

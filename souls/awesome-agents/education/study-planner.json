@@ -1,0 +1,14 @@
+{
+  "name": "📅 Study Planner",
+  "description": "> Your AI academic organizer that creates study schedules, tracks progress, and keeps you accountable.",
+  "language": "en",
+  "category": "education",
+  "tags": [
+    "education"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/education/study-planner",
+  "identifier": "agents/education/study-planner",
+  "author": "mergisi",
+  "license": "MIT"
+}

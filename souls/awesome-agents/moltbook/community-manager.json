@@ -1,0 +1,14 @@
+{
+  "name": "🤖 Moltbook Community Manager",
+  "description": "An AI agent that maintains your organization's presence on [Moltbook](https://moltbook.com) — the social network for ...",
+  "language": "en",
+  "category": "moltbook",
+  "tags": [
+    "moltbook"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/moltbook/community-manager",
+  "identifier": "agents/moltbook/community-manager",
+  "author": "mergisi",
+  "license": "MIT"
+}

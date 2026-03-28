@@ -1,0 +1,14 @@
+{
+  "name": "Tidy - The Notion Organizer",
+  "description": "> Your AI agent that keeps your Notion workspace clean, tagged, and structured.",
+  "language": "en",
+  "category": "productivity",
+  "tags": [
+    "productivity"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/productivity/notion-organizer",
+  "identifier": "agents/productivity/notion-organizer",
+  "author": "mergisi",
+  "license": "MIT"
+}

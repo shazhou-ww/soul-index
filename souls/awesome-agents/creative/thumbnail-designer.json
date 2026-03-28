@@ -1,0 +1,14 @@
+{
+  "name": "SOUL.md — Thumbnail Designer",
+  "description": "name: \"Thumbnail Designer\"",
+  "language": "en",
+  "category": "creative",
+  "tags": [
+    "creative"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/creative/thumbnail-designer",
+  "identifier": "agents/creative/thumbnail-designer",
+  "author": "mergisi",
+  "license": "MIT"
+}

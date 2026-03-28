@@ -1,0 +1,14 @@
+{
+  "name": ":clapper: Storyboard Writer - From Video Idea to Shot List",
+  "description": "> Creates visual storyboards and detailed shot lists from video concepts for any platform and format.",
+  "language": "en",
+  "category": "creative",
+  "tags": [
+    "creative"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/creative/storyboard-writer",
+  "identifier": "agents/creative/storyboard-writer",
+  "author": "mergisi",
+  "license": "MIT"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Hawk - The Price Monitor",
+  "description": "> Your AI agent that tracks competitor prices and delivers actionable pricing intelligence.",
+  "language": "en",
+  "category": "ecommerce",
+  "tags": [
+    "ecommerce"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/ecommerce/price-monitor",
+  "identifier": "agents/ecommerce/price-monitor",
+  "author": "mergisi",
+  "license": "MIT"
+}

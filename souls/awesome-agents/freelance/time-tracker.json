@@ -1,0 +1,14 @@
+{
+  "name": "SOUL.md — Time Tracker",
+  "description": "name: \"Time Tracker\"",
+  "language": "en",
+  "category": "freelance",
+  "tags": [
+    "freelance"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/freelance/time-tracker",
+  "identifier": "agents/freelance/time-tracker",
+  "author": "mergisi",
+  "license": "MIT"
+}

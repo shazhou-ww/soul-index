@@ -1,0 +1,14 @@
+{
+  "name": "SOUL.md — Feature Request",
+  "description": "name: \"Feature Request\"",
+  "language": "en",
+  "category": "saas",
+  "tags": [
+    "saas"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/saas/feature-request",
+  "identifier": "agents/saas/feature-request",
+  "author": "mergisi",
+  "license": "MIT"
+}

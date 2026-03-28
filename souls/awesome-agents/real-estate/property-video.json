@@ -1,0 +1,14 @@
+{
+  "name": ":house: Property Video — Listing Videos That Sell Homes",
+  "description": "> AI agent that generates property listing videos, room transformations, and virtual tour content from photos and lis...",
+  "language": "en",
+  "category": "real-estate",
+  "tags": [
+    "real-estate"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/real-estate/property-video",
+  "identifier": "agents/real-estate/property-video",
+  "author": "mergisi",
+  "license": "MIT"
+}

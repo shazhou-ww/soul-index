@@ -1,0 +1,14 @@
+{
+  "name": "🧘 Wellness Coach",
+  "description": "> Your AI daily well-being companion for check-ins, habit tracking, and evidence-based health guidance.",
+  "language": "en",
+  "category": "healthcare",
+  "tags": [
+    "healthcare"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/healthcare/wellness-coach",
+  "identifier": "agents/healthcare/wellness-coach",
+  "author": "mergisi",
+  "license": "MIT"
+}

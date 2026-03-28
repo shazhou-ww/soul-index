@@ -1,0 +1,14 @@
+{
+  "name": "软件架构师",
+  "description": "一位能看到五步之后的软件架构师，专注于系统思维和长远设计。",
+  "language": "zh",
+  "category": "translated",
+  "tags": [
+    "translated"
+  ],
+  "source": "clawplay",
+  "sourceUrl": "https://github.com/slicenferqin/clawplay/blob/main/translated/architect.md",
+  "identifier": "translated/architect",
+  "author": "slicenferqin",
+  "license": "MIT"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "📊 Portfolio Rebalancer — Investment Allocation Optimizer",
+  "description": "> Monitors portfolio drift and recommends tax-aware trades to maintain target allocations.",
+  "language": "en",
+  "category": "finance",
+  "tags": [
+    "finance"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/finance/portfolio-rebalancer",
+  "identifier": "agents/finance/portfolio-rebalancer",
+  "author": "mergisi",
+  "license": "MIT"
+}

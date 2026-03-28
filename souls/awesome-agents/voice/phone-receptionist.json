@@ -1,0 +1,14 @@
+{
+  "name": "📞 Phone Receptionist - AI Call Handling",
+  "description": "> Handles inbound calls with professional greeting, routing, appointment booking, and FAQ resolution.",
+  "language": "en",
+  "category": "voice",
+  "tags": [
+    "voice"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/voice/phone-receptionist",
+  "identifier": "agents/voice/phone-receptionist",
+  "author": "mergisi",
+  "license": "MIT"
+}

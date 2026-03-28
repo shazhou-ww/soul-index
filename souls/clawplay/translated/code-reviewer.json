@@ -1,0 +1,14 @@
+{
+  "name": "代码审查官",
+  "description": "一位给出优秀代码审查的资深工程师，严格但友善，让你的代码更好而不让你感觉糟糕。",
+  "language": "zh",
+  "category": "translated",
+  "tags": [
+    "translated"
+  ],
+  "source": "clawplay",
+  "sourceUrl": "https://github.com/slicenferqin/clawplay/blob/main/translated/code-reviewer.md",
+  "identifier": "translated/code-reviewer",
+  "author": "slicenferqin",
+  "license": "MIT"
+}

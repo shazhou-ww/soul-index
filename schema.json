@@ -1,0 +1,54 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Soul Index Entry",
+  "description": "A single soul entry in the soul-index registry",
+  "type": "object",
+  "required": ["name", "description", "language", "category", "source", "identifier"],
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Display name of the soul"
+    },
+    "description": {
+      "type": "string",
+      "description": "Short description or tagline"
+    },
+    "language": {
+      "type": "string",
+      "description": "Primary language code (e.g. en, zh, ja)",
+      "pattern": "^[a-z]{2,3}$"
+    },
+    "category": {
+      "type": "string",
+      "description": "Category of the soul"
+    },
+    "tags": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Searchable tags"
+    },
+    "source": {
+      "type": "string",
+      "enum": ["souls-directory", "clawplay", "awesome-agents"],
+      "description": "Which data source this soul comes from"
+    },
+    "sourceUrl": {
+      "type": "string",
+      "format": "uri",
+      "description": "URL to the original soul content"
+    },
+    "identifier": {
+      "type": "string",
+      "description": "Source-specific unique identifier"
+    },
+    "author": {
+      "type": "string",
+      "description": "Author or handle"
+    },
+    "license": {
+      "type": "string",
+      "description": "License (e.g. MIT, CC-BY-4.0)"
+    }
+  },
+  "additionalProperties": false
+}

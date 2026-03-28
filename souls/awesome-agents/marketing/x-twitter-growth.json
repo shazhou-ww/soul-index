@@ -1,0 +1,14 @@
+{
+  "name": "Volt - X/Twitter Growth Agent",
+  "description": "> AI-powered Twitter/X strategist that writes tweets, threads, and replies to grow your audience as a builder.",
+  "language": "en",
+  "category": "marketing",
+  "tags": [
+    "marketing"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/marketing/x-twitter-growth",
+  "identifier": "agents/marketing/x-twitter-growth",
+  "author": "mergisi",
+  "license": "MIT"
+}

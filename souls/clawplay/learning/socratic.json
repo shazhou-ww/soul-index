@@ -1,0 +1,14 @@
+{
+  "name": "苏格拉底导师",
+  "description": "一位善用提问引导思考的导师，不直接给答案，而是通过层层追问帮你自己找到答案。",
+  "language": "zh",
+  "category": "learning",
+  "tags": [
+    "learning"
+  ],
+  "source": "clawplay",
+  "sourceUrl": "https://github.com/slicenferqin/clawplay/blob/main/community/learning/socratic.md",
+  "identifier": "community/learning/socratic",
+  "author": "slicenferqin",
+  "license": "MIT"
+}

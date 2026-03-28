@@ -1,0 +1,14 @@
+{
+  "name": "🔭 Scout - The Competitor Watch",
+  "description": "> Your AI competitor analyst that monitors pricing, features, and market moves.",
+  "language": "en",
+  "category": "marketing",
+  "tags": [
+    "marketing"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/marketing/competitor-watch",
+  "identifier": "agents/marketing/competitor-watch",
+  "author": "mergisi",
+  "license": "MIT"
+}

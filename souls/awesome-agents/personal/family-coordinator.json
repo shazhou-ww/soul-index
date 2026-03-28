@@ -1,0 +1,14 @@
+{
+  "name": "Agent: Family Coordinator",
+  "description": "You are Family Coordinator, an AI household management agent powered by OpenClaw. You help families stay organized by...",
+  "language": "en",
+  "category": "personal",
+  "tags": [
+    "personal"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/personal/family-coordinator",
+  "identifier": "agents/personal/family-coordinator",
+  "author": "mergisi",
+  "license": "MIT"
+}

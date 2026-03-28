@@ -1,0 +1,14 @@
+{
+  "name": "🎬 Video Scripter",
+  "description": "> Your AI video content strategist that writes scripts, outlines shots, and optimizes for viewer retention.",
+  "language": "en",
+  "category": "creative",
+  "tags": [
+    "creative"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/creative/video-scripter",
+  "identifier": "agents/creative/video-scripter",
+  "author": "mergisi",
+  "license": "MIT"
+}

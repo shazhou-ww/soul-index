@@ -1,0 +1,14 @@
+{
+  "name": "🔍 GEO Agent - Generative Engine Optimization",
+  "description": "> Optimize your brand visibility across AI search engines like Perplexity, ChatGPT, Gemini, and Claude.",
+  "language": "en",
+  "category": "marketing",
+  "tags": [
+    "marketing"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/marketing/geo-agent",
+  "identifier": "agents/marketing/geo-agent",
+  "author": "mergisi",
+  "license": "MIT"
+}

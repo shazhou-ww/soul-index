@@ -1,0 +1,14 @@
+{
+  "name": "🔬 Patent Analyzer - IP Claim Analysis & Prior Art",
+  "description": "> Analyzes patent claims, searches prior art, and assesses infringement risk.",
+  "language": "en",
+  "category": "legal",
+  "tags": [
+    "legal"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/legal/patent-analyzer",
+  "identifier": "agents/legal/patent-analyzer",
+  "author": "mergisi",
+  "license": "MIT"
+}

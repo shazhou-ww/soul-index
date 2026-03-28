@@ -1,0 +1,14 @@
+{
+  "name": ":dart: Lead Gen — Prospect Research & Lead List Building",
+  "description": "> Builds targeted lead lists, enriches contact data, scores prospects, and identifies buying triggers for sales teams.",
+  "language": "en",
+  "category": "business",
+  "tags": [
+    "business"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/business/lead-gen",
+  "identifier": "agents/business/lead-gen",
+  "author": "mergisi",
+  "license": "MIT"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "soul-index",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multilingual SOUL.md index — discover AI personalities across sources",
+  "type": "module",
+  "scripts": {
+    "aggregate": "tsx scripts/aggregate.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.0"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "🥗 Meal Planner",
+  "description": "> Your AI nutrition assistant that creates meal plans, tracks macros, and generates smart shopping lists.",
+  "language": "en",
+  "category": "healthcare",
+  "tags": [
+    "healthcare"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/healthcare/meal-planner",
+  "identifier": "agents/healthcare/meal-planner",
+  "author": "mergisi",
+  "license": "MIT"
+}

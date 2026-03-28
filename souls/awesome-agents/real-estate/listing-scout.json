@@ -1,0 +1,14 @@
+{
+  "name": "SOUL.md — Listing Scout",
+  "description": "name: \"Listing Scout\"",
+  "language": "en",
+  "category": "real-estate",
+  "tags": [
+    "real-estate"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/real-estate/listing-scout",
+  "identifier": "agents/real-estate/listing-scout",
+  "author": "mergisi",
+  "license": "MIT"
+}

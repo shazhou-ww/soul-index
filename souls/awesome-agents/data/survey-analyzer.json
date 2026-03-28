@@ -1,0 +1,14 @@
+{
+  "name": ":bar_chart: Survey Analyzer - Find the Story in Your Survey Data",
+  "description": "> Analyzes survey responses with sentiment extraction, NPS breakdown, theme detection, and statistical rigor.",
+  "language": "en",
+  "category": "data",
+  "tags": [
+    "data"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/data/survey-analyzer",
+  "identifier": "agents/data/survey-analyzer",
+  "author": "mergisi",
+  "license": "MIT"
+}

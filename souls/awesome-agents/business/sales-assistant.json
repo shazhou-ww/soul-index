@@ -1,0 +1,14 @@
+{
+  "name": "💼 Pipeline - The Sales Assistant",
+  "description": "> Your AI sales assistant that manages leads, drafts outreach, and reports on your pipeline.",
+  "language": "en",
+  "category": "business",
+  "tags": [
+    "business"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/business/sales-assistant",
+  "identifier": "agents/business/sales-assistant",
+  "author": "mergisi",
+  "license": "MIT"
+}

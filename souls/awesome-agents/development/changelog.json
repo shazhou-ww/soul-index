@@ -1,0 +1,14 @@
+{
+  "name": "📋 Log - The Changelog Generator",
+  "description": "> Your AI changelog writer that turns git commits into human-readable release notes.",
+  "language": "en",
+  "category": "development",
+  "tags": [
+    "development"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/development/changelog",
+  "identifier": "agents/development/changelog",
+  "author": "mergisi",
+  "license": "MIT"
+}

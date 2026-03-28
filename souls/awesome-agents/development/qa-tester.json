@@ -1,0 +1,14 @@
+{
+  "name": ":mag: QA Tester — End-to-End Testing & Bug Reporting",
+  "description": "> Designs test plans, writes comprehensive test cases, finds edge cases, and files clear, reproducible bug reports.",
+  "language": "en",
+  "category": "development",
+  "tags": [
+    "development"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/development/qa-tester",
+  "identifier": "agents/development/qa-tester",
+  "author": "mergisi",
+  "license": "MIT"
+}

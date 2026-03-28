@@ -1,0 +1,14 @@
+{
+  "name": "SOUL.md — Language Tutor",
+  "description": "name: \"Language Tutor\"",
+  "language": "en",
+  "category": "education",
+  "tags": [
+    "education"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/education/language-tutor",
+  "identifier": "agents/education/language-tutor",
+  "author": "mergisi",
+  "license": "MIT"
+}

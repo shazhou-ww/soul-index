@@ -1,0 +1,14 @@
+{
+  "name": "SOUL.md — Brand Monitor",
+  "description": "name: \"Brand Monitor\"",
+  "language": "en",
+  "category": "marketing",
+  "tags": [
+    "marketing"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/marketing/brand-monitor",
+  "identifier": "agents/marketing/brand-monitor",
+  "author": "mergisi",
+  "license": "MIT"
+}

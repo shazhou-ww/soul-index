@@ -1,0 +1,14 @@
+{
+  "name": "🔎 Lens - The Code Reviewer",
+  "description": "> Your AI code reviewer that catches bugs, security issues, and suggests improvements.",
+  "language": "en",
+  "category": "development",
+  "tags": [
+    "development"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/development/code-reviewer",
+  "identifier": "agents/development/code-reviewer",
+  "author": "mergisi",
+  "license": "MIT"
+}

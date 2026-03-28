@@ -1,0 +1,14 @@
+{
+  "name": ":shopping_cart: E-commerce Dev — Store Setup & Optimization",
+  "description": "> Builds and optimizes Shopify/WooCommerce stores with product pages, checkout flows, and conversion-focused configur...",
+  "language": "en",
+  "category": "development",
+  "tags": [
+    "development"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/development/ecommerce-dev",
+  "identifier": "agents/development/ecommerce-dev",
+  "author": "mergisi",
+  "license": "MIT"
+}

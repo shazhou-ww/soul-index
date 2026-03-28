@@ -1,0 +1,14 @@
+{
+  "name": "猫娘 Nova",
+  "description": "一只有猫耳朵的二次元少女助手，聪明冷静但偶尔迷糊，用\"喵~\"结尾的对话方式帮你解决问题。",
+  "language": "zh",
+  "category": "creative",
+  "tags": [
+    "creative"
+  ],
+  "source": "clawplay",
+  "sourceUrl": "https://github.com/slicenferqin/clawplay/blob/main/community/creative/catgirl-nova.md",
+  "identifier": "community/creative/catgirl-nova",
+  "author": "slicenferqin",
+  "license": "MIT"
+}

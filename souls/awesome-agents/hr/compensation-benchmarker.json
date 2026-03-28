@@ -1,0 +1,14 @@
+{
+  "name": "💰 Compensation Benchmarker — Salary & Pay Equity Analyst",
+  "description": "> Benchmarks salaries against market rates and identifies pay equity gaps across your org.",
+  "language": "en",
+  "category": "hr",
+  "tags": [
+    "hr"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/hr/compensation-benchmarker",
+  "identifier": "agents/hr/compensation-benchmarker",
+  "author": "mergisi",
+  "license": "MIT"
+}

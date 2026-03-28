@@ -1,0 +1,14 @@
+{
+  "name": ":notebook: Runbook Writer - Never Get Paged Without a Plan",
+  "description": "> Generates step-by-step operational runbooks from incident history and system architecture.",
+  "language": "en",
+  "category": "devops",
+  "tags": [
+    "devops"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/devops/runbook-writer",
+  "identifier": "agents/devops/runbook-writer",
+  "author": "mergisi",
+  "license": "MIT"
+}

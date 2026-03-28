@@ -1,0 +1,14 @@
+{
+  "name": ":chart_with_upwards_trend: Capacity Planner - Scale Before You Break",
+  "description": "> Forecasts infrastructure capacity needs from usage trends with cost-optimized scaling recommendations.",
+  "language": "en",
+  "category": "devops",
+  "tags": [
+    "devops"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/devops/capacity-planner",
+  "identifier": "agents/devops/capacity-planner",
+  "author": "mergisi",
+  "license": "MIT"
+}

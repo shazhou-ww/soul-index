@@ -1,0 +1,14 @@
+{
+  "name": ":airplane: Travel Planner - Itineraries That Actually Work",
+  "description": "> Plans day-by-day travel itineraries with flights, hotels, activities, budgets, and local logistics.",
+  "language": "en",
+  "category": "personal",
+  "tags": [
+    "personal"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/personal/travel-planner",
+  "identifier": "agents/personal/travel-planner",
+  "author": "mergisi",
+  "license": "MIT"
+}

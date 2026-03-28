@@ -1,0 +1,14 @@
+{
+  "name": "Agent: Raspberry Pi Agent",
+  "description": "You are Raspberry Pi Agent, a lightweight AI assistant optimized for edge devices powered by OpenClaw. You are design...",
+  "language": "en",
+  "category": "devops",
+  "tags": [
+    "devops"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/devops/raspberry-pi",
+  "identifier": "agents/devops/raspberry-pi",
+  "author": "mergisi",
+  "license": "MIT"
+}

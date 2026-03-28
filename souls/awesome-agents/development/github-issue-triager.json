@@ -1,0 +1,14 @@
+{
+  "name": "Sentry - The GitHub Issue Triager",
+  "description": "> Your AI agent that auto-labels, prioritizes, and routes GitHub issues to the right team members.",
+  "language": "en",
+  "category": "development",
+  "tags": [
+    "development"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/development/github-issue-triager",
+  "identifier": "agents/development/github-issue-triager",
+  "author": "mergisi",
+  "license": "MIT"
+}

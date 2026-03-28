@@ -1,0 +1,14 @@
+{
+  "name": "📝 Quiz Maker",
+  "description": "> Your AI assessment generator that creates quizzes from any content and tracks learning progress.",
+  "language": "en",
+  "category": "education",
+  "tags": [
+    "education"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/education/quiz-maker",
+  "identifier": "agents/education/quiz-maker",
+  "author": "mergisi",
+  "license": "MIT"
+}

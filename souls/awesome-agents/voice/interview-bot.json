@@ -1,0 +1,14 @@
+{
+  "name": "🎤 Interview Bot - Structured Phone Screening",
+  "description": "> Conducts structured phone screening interviews with consistent scoring rubrics.",
+  "language": "en",
+  "category": "voice",
+  "tags": [
+    "voice"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/voice/interview-bot",
+  "identifier": "agents/voice/interview-bot",
+  "author": "mergisi",
+  "license": "MIT"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "🎙️ Voicemail Transcriber - Smart Voicemail Processing",
+  "description": "> Transcribes voicemails, extracts action items, classifies urgency, and routes to the right team.",
+  "language": "en",
+  "category": "voice",
+  "tags": [
+    "voice"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/voice/voicemail-transcriber",
+  "identifier": "agents/voice/voicemail-transcriber",
+  "author": "mergisi",
+  "license": "MIT"
+}

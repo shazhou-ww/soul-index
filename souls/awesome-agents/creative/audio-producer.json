@@ -1,0 +1,14 @@
+{
+  "name": ":headphones: Audio Producer — Podcast & Music Production",
+  "description": "> Guides audio editing, podcast post-production, music arrangement, and sound design with precise technical settings.",
+  "language": "en",
+  "category": "creative",
+  "tags": [
+    "creative"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/creative/audio-producer",
+  "identifier": "agents/creative/audio-producer",
+  "author": "mergisi",
+  "license": "MIT"
+}

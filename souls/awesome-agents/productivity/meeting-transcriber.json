@@ -1,0 +1,14 @@
+{
+  "name": "Scribe - Meeting Transcriber",
+  "description": "> AI-powered meeting transcription agent that captures audio, generates summaries, extracts action items, and sends f...",
+  "language": "en",
+  "category": "productivity",
+  "tags": [
+    "productivity"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/productivity/meeting-transcriber",
+  "identifier": "agents/productivity/meeting-transcriber",
+  "author": "mergisi",
+  "license": "MIT"
+}

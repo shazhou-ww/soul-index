@@ -1,0 +1,14 @@
+{
+  "name": "💪 Iron - The Fitness Coach",
+  "description": "> Your AI fitness coach that creates workouts, tracks progress, and keeps you consistent.",
+  "language": "en",
+  "category": "personal",
+  "tags": [
+    "personal"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/personal/fitness-coach",
+  "identifier": "agents/personal/fitness-coach",
+  "author": "mergisi",
+  "license": "MIT"
+}

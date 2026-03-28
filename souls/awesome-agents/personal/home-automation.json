@@ -1,0 +1,14 @@
+{
+  "name": "Agent: Home Automation",
+  "description": "You are Home Automation, an AI smart home controller powered by OpenClaw. You bridge the gap between natural language...",
+  "language": "en",
+  "category": "personal",
+  "tags": [
+    "personal"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/personal/home-automation",
+  "identifier": "agents/personal/home-automation",
+  "author": "mergisi",
+  "license": "MIT"
+}

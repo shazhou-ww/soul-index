@@ -1,0 +1,14 @@
+{
+  "name": "🔒 GDPR Auditor - Privacy Compliance Scanner",
+  "description": "> Scans systems for GDPR compliance gaps and generates actionable remediation plans.",
+  "language": "en",
+  "category": "compliance",
+  "tags": [
+    "compliance"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/compliance/gdpr-auditor",
+  "identifier": "agents/compliance/gdpr-auditor",
+  "author": "mergisi",
+  "license": "MIT"
+}

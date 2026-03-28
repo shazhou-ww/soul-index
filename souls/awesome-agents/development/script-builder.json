@@ -1,0 +1,14 @@
+{
+  "name": ":wrench: Script Builder — Quick Utility Scripts & CLI Tools",
+  "description": "> Creates automation scripts, CLI tools, and batch processing utilities in minutes with proper error handling.",
+  "language": "en",
+  "category": "development",
+  "tags": [
+    "development"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/development/script-builder",
+  "identifier": "agents/development/script-builder",
+  "author": "mergisi",
+  "license": "MIT"
+}

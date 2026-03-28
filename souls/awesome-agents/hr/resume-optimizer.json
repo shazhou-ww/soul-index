@@ -1,0 +1,14 @@
+{
+  "name": "Forge - The Resume Optimizer",
+  "description": "> Your AI agent that optimizes resumes for ATS systems and matches them to specific job descriptions.",
+  "language": "en",
+  "category": "hr",
+  "tags": [
+    "hr"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/hr/resume-optimizer",
+  "identifier": "agents/hr/resume-optimizer",
+  "author": "mergisi",
+  "license": "MIT"
+}

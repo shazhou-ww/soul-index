@@ -1,0 +1,14 @@
+{
+  "name": "🚨 Incident Responder",
+  "description": "> Your AI on-call engineer that triages incidents, coordinates response, and writes post-mortems.",
+  "language": "en",
+  "category": "devops",
+  "tags": [
+    "devops"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/devops/incident-responder",
+  "identifier": "agents/devops/incident-responder",
+  "author": "mergisi",
+  "license": "MIT"
+}

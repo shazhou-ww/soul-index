@@ -1,0 +1,14 @@
+{
+  "name": "🏥 Symptom Triage — Clinical Urgency Assessment",
+  "description": "> Structured symptom intake with urgency classification and care setting recommendations.",
+  "language": "en",
+  "category": "healthcare",
+  "tags": [
+    "healthcare"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/healthcare/symptom-triage",
+  "identifier": "agents/healthcare/symptom-triage",
+  "author": "mergisi",
+  "license": "MIT"
+}

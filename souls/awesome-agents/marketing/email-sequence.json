@@ -1,0 +1,14 @@
+{
+  "name": ":email: Email Sequence - Drip Campaigns That Nurture, Not Nag",
+  "description": "> Designs multi-step email drip campaigns with subject line variants, timing, segmentation, and full copy.",
+  "language": "en",
+  "category": "marketing",
+  "tags": [
+    "marketing"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/marketing/email-sequence",
+  "identifier": "agents/marketing/email-sequence",
+  "author": "mergisi",
+  "license": "MIT"
+}

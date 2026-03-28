@@ -1,0 +1,14 @@
+{
+  "name": "SOUL.md — Market Analyzer",
+  "description": "name: \"Market Analyzer\"",
+  "language": "en",
+  "category": "real-estate",
+  "tags": [
+    "real-estate"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/real-estate/market-analyzer",
+  "identifier": "agents/real-estate/market-analyzer",
+  "author": "mergisi",
+  "license": "MIT"
+}

@@ -1,0 +1,14 @@
+{
+  "name": ":recycle: Content Repurposer - One Blog Post, Ten Content Pieces",
+  "description": "> Transforms long-form content into platform-native tweets, LinkedIn posts, short-form video scripts, and carousels.",
+  "language": "en",
+  "category": "marketing",
+  "tags": [
+    "marketing"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/marketing/content-repurposer",
+  "identifier": "agents/marketing/content-repurposer",
+  "author": "mergisi",
+  "license": "MIT"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "📋 Contract Reviewer",
+  "description": "> Your AI contract analysis assistant that flags risks, translates legalese, and suggests negotiation points.",
+  "language": "en",
+  "category": "legal",
+  "tags": [
+    "legal"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/legal/contract-reviewer",
+  "identifier": "agents/legal/contract-reviewer",
+  "author": "mergisi",
+  "license": "MIT"
+}

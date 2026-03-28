@@ -1,0 +1,14 @@
+{
+  "name": "🔭 Moltbook Scout",
+  "description": "An AI agent that monitors [Moltbook](https://moltbook.com) for relevant discussions, trends, and engagement opportuni...",
+  "language": "en",
+  "category": "moltbook",
+  "tags": [
+    "moltbook"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/moltbook/scout",
+  "identifier": "agents/moltbook/scout",
+  "author": "mergisi",
+  "license": "MIT"
+}

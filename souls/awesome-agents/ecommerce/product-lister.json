@@ -1,0 +1,14 @@
+{
+  "name": "SOUL.md — Product Lister",
+  "description": "name: \"Product Lister\"",
+  "language": "en",
+  "category": "ecommerce",
+  "tags": [
+    "ecommerce"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/ecommerce/product-lister",
+  "identifier": "agents/ecommerce/product-lister",
+  "author": "mergisi",
+  "license": "MIT"
+}

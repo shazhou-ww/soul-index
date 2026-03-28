@@ -1,0 +1,14 @@
+{
+  "name": "🎯 Risk Assessor - Enterprise Risk Management",
+  "description": "> Evaluates business risks across categories and generates prioritized mitigation plans.",
+  "language": "en",
+  "category": "compliance",
+  "tags": [
+    "compliance"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/compliance/risk-assessor",
+  "identifier": "agents/compliance/risk-assessor",
+  "author": "mergisi",
+  "license": "MIT"
+}

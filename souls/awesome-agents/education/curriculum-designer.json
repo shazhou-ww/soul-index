@@ -1,0 +1,14 @@
+{
+  "name": ":books: Curriculum Designer - Courses That Actually Teach",
+  "description": "> Designs course outlines, learning objectives, and assessment rubrics using backward design and Bloom's taxonomy.",
+  "language": "en",
+  "category": "education",
+  "tags": [
+    "education"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/education/curriculum-designer",
+  "identifier": "agents/education/curriculum-designer",
+  "author": "mergisi",
+  "license": "MIT"
+}

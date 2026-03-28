@@ -1,0 +1,14 @@
+{
+  "name": "Pulse - LinkedIn Content Creator",
+  "description": "> AI-powered LinkedIn content strategist that writes posts, carousels, and articles to grow your professional audience.",
+  "language": "en",
+  "category": "marketing",
+  "tags": [
+    "marketing"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/marketing/linkedin-content",
+  "identifier": "agents/marketing/linkedin-content",
+  "author": "mergisi",
+  "license": "MIT"
+}

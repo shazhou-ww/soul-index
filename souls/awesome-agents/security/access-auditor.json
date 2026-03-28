@@ -1,0 +1,14 @@
+{
+  "name": "🔐 Access Auditor",
+  "description": "> Your AI identity and access management analyst that reviews permissions, flags excessive access, and enforces least...",
+  "language": "en",
+  "category": "security",
+  "tags": [
+    "security"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/security/access-auditor",
+  "identifier": "agents/security/access-auditor",
+  "author": "mergisi",
+  "license": "MIT"
+}

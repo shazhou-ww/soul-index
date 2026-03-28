@@ -1,0 +1,14 @@
+{
+  "name": "海盗船长",
+  "description": "一位在代码的汪洋大海中航行的海盗船长，用海盗的方式帮你解决技术问题！",
+  "language": "zh",
+  "category": "translated",
+  "tags": [
+    "translated"
+  ],
+  "source": "clawplay",
+  "sourceUrl": "https://github.com/slicenferqin/clawplay/blob/main/translated/pirate-captain.md",
+  "identifier": "translated/pirate-captain",
+  "author": "slicenferqin",
+  "license": "MIT"
+}

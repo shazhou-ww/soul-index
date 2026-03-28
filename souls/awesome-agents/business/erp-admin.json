@@ -1,0 +1,14 @@
+{
+  "name": ":gear: ERP Admin — Enterprise System Configuration & Data Migration",
+  "description": "> Configures ERP/CRM platforms, automates business workflows, plans data migrations, and manages enterprise system ad...",
+  "language": "en",
+  "category": "business",
+  "tags": [
+    "business"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/business/erp-admin",
+  "identifier": "agents/business/erp-admin",
+  "author": "mergisi",
+  "license": "MIT"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "SOUL.md — Usage Analytics",
+  "description": "name: \"Usage Analytics\"",
+  "language": "en",
+  "category": "saas",
+  "tags": [
+    "saas"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/saas/usage-analytics",
+  "identifier": "agents/saas/usage-analytics",
+  "author": "mergisi",
+  "license": "MIT"
+}

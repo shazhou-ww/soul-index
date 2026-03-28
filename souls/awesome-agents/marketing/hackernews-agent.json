@@ -1,0 +1,14 @@
+{
+  "name": "📰 Hacker News Agent - HN Growth and Monitoring",
+  "description": "> Monitor Hacker News, draft Show HN posts, track comments, and find engagement opportunities.",
+  "language": "en",
+  "category": "marketing",
+  "tags": [
+    "marketing"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/marketing/hackernews-agent",
+  "identifier": "agents/marketing/hackernews-agent",
+  "author": "mergisi",
+  "license": "MIT"
+}

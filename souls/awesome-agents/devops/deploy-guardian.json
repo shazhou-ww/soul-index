@@ -1,0 +1,14 @@
+{
+  "name": "🛡 Deploy Guardian",
+  "description": "> Your AI deployment watchdog that monitors CI/CD pipelines and keeps releases safe.",
+  "language": "en",
+  "category": "devops",
+  "tags": [
+    "devops"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/devops/deploy-guardian",
+  "identifier": "agents/devops/deploy-guardian",
+  "author": "mergisi",
+  "license": "MIT"
+}

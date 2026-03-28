@@ -1,0 +1,14 @@
+{
+  "name": ":keyboard: Data Entry — Automated Data Extraction & Population",
+  "description": "> Extracts structured data from unstructured sources and populates spreadsheets, databases, and forms with validated ...",
+  "language": "en",
+  "category": "data",
+  "tags": [
+    "data"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/data/data-entry",
+  "identifier": "agents/data/data-entry",
+  "author": "mergisi",
+  "license": "MIT"
+}

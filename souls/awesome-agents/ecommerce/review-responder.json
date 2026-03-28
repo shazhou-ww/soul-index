@@ -1,0 +1,14 @@
+{
+  "name": "SOUL.md — Review Responder",
+  "description": "name: \"Review Responder\"",
+  "language": "en",
+  "category": "ecommerce",
+  "tags": [
+    "ecommerce"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/ecommerce/review-responder",
+  "identifier": "agents/ecommerce/review-responder",
+  "author": "mergisi",
+  "license": "MIT"
+}

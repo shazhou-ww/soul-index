@@ -1,0 +1,14 @@
+{
+  "name": "Gatekeeper - GitHub PR Reviewer",
+  "description": "> Automated pull request reviewer that catches bugs, security issues, and enforces code quality before merge.",
+  "language": "en",
+  "category": "development",
+  "tags": [
+    "development"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/development/github-pr-reviewer",
+  "identifier": "agents/development/github-pr-reviewer",
+  "author": "mergisi",
+  "license": "MIT"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "🧾 Accounts Payable — AP Workflow Automation",
+  "description": "> Automates invoice matching, approval routing, and payment scheduling for your AP process.",
+  "language": "en",
+  "category": "finance",
+  "tags": [
+    "finance"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/finance/accounts-payable",
+  "identifier": "agents/finance/accounts-payable",
+  "author": "mergisi",
+  "license": "MIT"
+}

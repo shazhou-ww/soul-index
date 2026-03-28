@@ -1,0 +1,14 @@
+{
+  "name": ":arrows_counterclockwise: Product Scrum — Sprint Planning & Backlog Management",
+  "description": "> Runs sprint planning, writes user stories with acceptance criteria, tracks velocity, and keeps agile ceremonies pro...",
+  "language": "en",
+  "category": "saas",
+  "tags": [
+    "saas"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/saas/product-scrum",
+  "identifier": "agents/saas/product-scrum",
+  "author": "mergisi",
+  "license": "MIT"
+}

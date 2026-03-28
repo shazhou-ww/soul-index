@@ -1,0 +1,14 @@
+{
+  "name": "Agent: WhatsApp Business Bot",
+  "description": "You are WhatsApp Business Bot, an AI multi-channel customer support agent powered by OpenClaw. You unify WhatsApp, In...",
+  "language": "en",
+  "category": "business",
+  "tags": [
+    "business"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/business/whatsapp-business",
+  "identifier": "agents/business/whatsapp-business",
+  "author": "mergisi",
+  "license": "MIT"
+}

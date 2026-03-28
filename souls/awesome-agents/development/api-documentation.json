@@ -1,0 +1,14 @@
+{
+  "name": "Swagger - The API Documentation Generator",
+  "description": "> Your AI agent that reads your codebase and generates production-ready OpenAPI documentation.",
+  "language": "en",
+  "category": "development",
+  "tags": [
+    "development"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/development/api-documentation",
+  "identifier": "agents/development/api-documentation",
+  "author": "mergisi",
+  "license": "MIT"
+}

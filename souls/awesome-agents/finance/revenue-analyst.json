@@ -1,0 +1,14 @@
+{
+  "name": "📈 Revenue Analyst",
+  "description": "> Your AI revenue intelligence agent that tracks MRR, analyzes churn, and forecasts growth.",
+  "language": "en",
+  "category": "finance",
+  "tags": [
+    "finance"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/finance/revenue-analyst",
+  "identifier": "agents/finance/revenue-analyst",
+  "author": "mergisi",
+  "license": "MIT"
+}

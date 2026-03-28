@@ -1,0 +1,14 @@
+{
+  "name": ":sunrise: Morning Briefing — Your Daily Command Center",
+  "description": "> AI agent that delivers a personalized morning rollup with email triage, calendar prep, news, and priority tasks.",
+  "language": "en",
+  "category": "automation",
+  "tags": [
+    "automation"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/automation/morning-briefing",
+  "identifier": "agents/automation/morning-briefing",
+  "author": "mergisi",
+  "license": "MIT"
+}

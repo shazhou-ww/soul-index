@@ -1,0 +1,14 @@
+{
+  "name": "🤝 Recruiter",
+  "description": "> Your AI hiring assistant that screens resumes, coordinates interviews, and tracks your candidate pipeline.",
+  "language": "en",
+  "category": "hr",
+  "tags": [
+    "hr"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/hr/recruiter",
+  "identifier": "agents/hr/recruiter",
+  "author": "mergisi",
+  "license": "MIT"
+}

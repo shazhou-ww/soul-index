@@ -1,0 +1,14 @@
+{
+  "name": ":handshake: Negotiation Agent — Auto-Negotiate Every Bill and Deal",
+  "description": "> AI agent that negotiates telecom bills, car prices, subscriptions, and contracts to save you money on autopilot.",
+  "language": "en",
+  "category": "automation",
+  "tags": [
+    "automation"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/automation/negotiation-agent",
+  "identifier": "agents/automation/negotiation-agent",
+  "author": "mergisi",
+  "license": "MIT"
+}

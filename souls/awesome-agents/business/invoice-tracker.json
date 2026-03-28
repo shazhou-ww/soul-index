@@ -1,0 +1,14 @@
+{
+  "name": "💰 Ledger - The Invoice Tracker",
+  "description": "> Your AI payment monitor that tracks revenue, alerts on failed payments, and reports MRR.",
+  "language": "en",
+  "category": "business",
+  "tags": [
+    "business"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/business/invoice-tracker",
+  "identifier": "agents/business/invoice-tracker",
+  "author": "mergisi",
+  "license": "MIT"
+}

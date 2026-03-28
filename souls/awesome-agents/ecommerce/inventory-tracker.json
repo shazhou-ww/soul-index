@@ -1,0 +1,14 @@
+{
+  "name": "SOUL.md — Inventory Tracker",
+  "description": "name: \"Inventory Tracker\"",
+  "language": "en",
+  "category": "ecommerce",
+  "tags": [
+    "ecommerce"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/ecommerce/inventory-tracker",
+  "identifier": "agents/ecommerce/inventory-tracker",
+  "author": "mergisi",
+  "license": "MIT"
+}

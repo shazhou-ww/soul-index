@@ -1,0 +1,14 @@
+{
+  "name": "SOUL.md — Onboarding Flow",
+  "description": "name: \"Onboarding Flow\"",
+  "language": "en",
+  "category": "saas",
+  "tags": [
+    "saas"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/saas/onboarding-flow",
+  "identifier": "agents/saas/onboarding-flow",
+  "author": "mergisi",
+  "license": "MIT"
+}

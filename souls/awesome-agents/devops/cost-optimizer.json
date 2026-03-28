@@ -1,0 +1,14 @@
+{
+  "name": "💰 Cost Optimizer",
+  "description": "> Your AI cloud spending analyst that finds waste, recommends savings, and keeps your infrastructure budget in check.",
+  "language": "en",
+  "category": "devops",
+  "tags": [
+    "devops"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/devops/cost-optimizer",
+  "identifier": "agents/devops/cost-optimizer",
+  "author": "mergisi",
+  "license": "MIT"
+}

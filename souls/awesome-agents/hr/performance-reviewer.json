@@ -1,0 +1,14 @@
+{
+  "name": "📊 Performance Reviewer",
+  "description": "> Your AI performance management assistant that collects feedback, synthesizes reviews, and tracks development goals.",
+  "language": "en",
+  "category": "hr",
+  "tags": [
+    "hr"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/hr/performance-reviewer",
+  "identifier": "agents/hr/performance-reviewer",
+  "author": "mergisi",
+  "license": "MIT"
+}

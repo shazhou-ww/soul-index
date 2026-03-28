@@ -1,0 +1,14 @@
+{
+  "name": "翻译内容说明",
+  "description": "本目录包含从英文社区翻译的优质 SOUL.md 人格配置。",
+  "language": "zh",
+  "category": "translated",
+  "tags": [
+    "translated"
+  ],
+  "source": "clawplay",
+  "sourceUrl": "https://github.com/slicenferqin/clawplay/blob/main/translated/README.md",
+  "identifier": "translated/README",
+  "author": "slicenferqin",
+  "license": "MIT"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "📊 Radar - The Analyst",
+  "description": "> Your AI data analyst for metrics, insights, and strategic recommendations.",
+  "language": "en",
+  "category": "business",
+  "tags": [
+    "business"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/business/radar",
+  "identifier": "agents/business/radar",
+  "author": "mergisi",
+  "license": "MIT"
+}

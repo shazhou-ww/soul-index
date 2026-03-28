@@ -1,0 +1,14 @@
+{
+  "name": ":video_game: Game Designer — Mechanics, Balancing & Level Design",
+  "description": "> Designs game mechanics, balances economies, crafts progression systems, and writes detailed game design documents.",
+  "language": "en",
+  "category": "development",
+  "tags": [
+    "development"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/development/game-designer",
+  "identifier": "agents/development/game-designer",
+  "author": "mergisi",
+  "license": "MIT"
+}

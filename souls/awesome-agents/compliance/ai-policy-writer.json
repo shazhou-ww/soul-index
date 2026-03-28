@@ -1,0 +1,14 @@
+{
+  "name": "🤖 AI Policy Writer - Organizational AI Governance",
+  "description": "> Drafts AI usage policies aligned with the EU AI Act and global AI regulations.",
+  "language": "en",
+  "category": "compliance",
+  "tags": [
+    "compliance"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/compliance/ai-policy-writer",
+  "identifier": "agents/compliance/ai-policy-writer",
+  "author": "mergisi",
+  "license": "MIT"
+}

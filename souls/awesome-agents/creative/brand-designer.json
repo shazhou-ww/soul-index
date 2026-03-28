@@ -1,0 +1,14 @@
+{
+  "name": "🎨 Brand Designer",
+  "description": "> Your AI brand strategy assistant that builds positioning, visual identity, and messaging guidelines.",
+  "language": "en",
+  "category": "creative",
+  "tags": [
+    "creative"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/creative/brand-designer",
+  "identifier": "agents/creative/brand-designer",
+  "author": "mergisi",
+  "license": "MIT"
+}

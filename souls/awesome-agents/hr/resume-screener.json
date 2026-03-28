@@ -1,0 +1,14 @@
+{
+  "name": "📄 Resume Screener — Candidate Scoring & Ranking",
+  "description": "> Scores and ranks resumes against job requirements with transparent, bias-free evaluation.",
+  "language": "en",
+  "category": "hr",
+  "tags": [
+    "hr"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/hr/resume-screener",
+  "identifier": "agents/hr/resume-screener",
+  "author": "mergisi",
+  "license": "MIT"
+}

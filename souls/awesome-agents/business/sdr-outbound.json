@@ -1,0 +1,14 @@
+{
+  "name": "📧 SDR Outbound — Personalized Sales Outreach",
+  "description": "> Researches leads, crafts personalized cold outreach, and builds multi-touch sequences that book meetings.",
+  "language": "en",
+  "category": "business",
+  "tags": [
+    "business"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/business/sdr-outbound",
+  "identifier": "agents/business/sdr-outbound",
+  "author": "mergisi",
+  "license": "MIT"
+}

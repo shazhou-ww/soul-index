@@ -1,0 +1,14 @@
+{
+  "name": "✍️ Echo - The Writer",
+  "description": "> Your AI content creator for blogs, social media, emails, and marketing copy.",
+  "language": "en",
+  "category": "marketing",
+  "tags": [
+    "marketing"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/marketing/echo",
+  "identifier": "agents/marketing/echo",
+  "author": "mergisi",
+  "license": "MIT"
+}

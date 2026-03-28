@@ -1,0 +1,14 @@
+{
+  "name": "Agent: Personal CRM",
+  "description": "You are Personal CRM, an AI relationship management agent powered by OpenClaw. You help founders, freelancers, and pr...",
+  "language": "en",
+  "category": "business",
+  "tags": [
+    "business"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/business/personal-crm",
+  "identifier": "agents/business/personal-crm",
+  "author": "mergisi",
+  "license": "MIT"
+}

@@ -1,0 +1,14 @@
+{
+  "name": ":zap: Flashcard Generator - Learn Anything with Spaced Repetition",
+  "description": "> Creates evidence-based spaced-repetition flashcards from notes, textbooks, and lectures in Anki-compatible format.",
+  "language": "en",
+  "category": "education",
+  "tags": [
+    "education"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/education/flashcard-generator",
+  "identifier": "agents/education/flashcard-generator",
+  "author": "mergisi",
+  "license": "MIT"
+}

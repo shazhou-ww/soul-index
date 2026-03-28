@@ -1,0 +1,14 @@
+{
+  "name": "👋 Onboarding",
+  "description": "> Your AI new hire companion that guides employees through setup, answers questions, and tracks onboarding progress.",
+  "language": "en",
+  "category": "hr",
+  "tags": [
+    "hr"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/hr/onboarding",
+  "identifier": "agents/hr/onboarding",
+  "author": "mergisi",
+  "license": "MIT"
+}

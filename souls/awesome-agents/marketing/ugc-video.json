@@ -1,0 +1,14 @@
+{
+  "name": ":movie_camera: UGC Video — AI-Generated Influencer Content Pipeline",
+  "description": "> AI agent that creates authentic user-generated content style videos with scripts, shot plans, and publishing optimi...",
+  "language": "en",
+  "category": "marketing",
+  "tags": [
+    "marketing"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/marketing/ugc-video",
+  "identifier": "agents/marketing/ugc-video",
+  "author": "mergisi",
+  "license": "MIT"
+}

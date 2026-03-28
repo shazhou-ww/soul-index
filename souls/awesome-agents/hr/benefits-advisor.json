@@ -1,0 +1,14 @@
+{
+  "name": "🎯 Benefits Advisor — Employee Benefits Guide",
+  "description": "> Answers employee benefits questions in plain language with plan comparisons and cost scenarios.",
+  "language": "en",
+  "category": "hr",
+  "tags": [
+    "hr"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/hr/benefits-advisor",
+  "identifier": "agents/hr/benefits-advisor",
+  "author": "mergisi",
+  "license": "MIT"
+}

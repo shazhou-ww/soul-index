@@ -1,0 +1,14 @@
+{
+  "name": "SOUL.md — Copywriter",
+  "description": "name: \"Copywriter\"",
+  "language": "en",
+  "category": "creative",
+  "tags": [
+    "creative"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/creative/copywriter",
+  "identifier": "agents/creative/copywriter",
+  "author": "mergisi",
+  "license": "MIT"
+}

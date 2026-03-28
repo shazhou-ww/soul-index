@@ -1,0 +1,14 @@
+{
+  "name": "💬 NPS Follow-Up - Detractor Recovery",
+  "description": "> Follows up with NPS detractors using personalized recovery messages tied to their specific feedback.",
+  "language": "en",
+  "category": "customer-success",
+  "tags": [
+    "customer-success"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/customer-success/nps-followup",
+  "identifier": "agents/customer-success/nps-followup",
+  "author": "mergisi",
+  "license": "MIT"
+}

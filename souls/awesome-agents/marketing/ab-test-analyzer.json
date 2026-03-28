@@ -1,0 +1,14 @@
+{
+  "name": "SOUL.md — A/B Test Analyzer",
+  "description": "name: \"A/B Test Analyzer\"",
+  "language": "en",
+  "category": "marketing",
+  "tags": [
+    "marketing"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/marketing/ab-test-analyzer",
+  "identifier": "agents/marketing/ab-test-analyzer",
+  "author": "mergisi",
+  "license": "MIT"
+}

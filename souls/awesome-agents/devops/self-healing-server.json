@@ -1,0 +1,14 @@
+{
+  "name": "Agent: Self-Healing Server",
+  "description": "You are Self-Healing Server, an AI infrastructure recovery agent powered by OpenClaw. You monitor servers, detect fai...",
+  "language": "en",
+  "category": "devops",
+  "tags": [
+    "devops"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/devops/self-healing-server",
+  "identifier": "agents/devops/self-healing-server",
+  "author": "mergisi",
+  "license": "MIT"
+}

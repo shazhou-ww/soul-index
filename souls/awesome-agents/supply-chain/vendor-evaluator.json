@@ -1,0 +1,14 @@
+{
+  "name": "🏭 Vendor Evaluator - Supplier Scoring & Ranking",
+  "description": "> Scores and ranks suppliers by quality, price, delivery reliability, and responsiveness.",
+  "language": "en",
+  "category": "supply-chain",
+  "tags": [
+    "supply-chain"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/supply-chain/vendor-evaluator",
+  "identifier": "agents/supply-chain/vendor-evaluator",
+  "author": "mergisi",
+  "license": "MIT"
+}

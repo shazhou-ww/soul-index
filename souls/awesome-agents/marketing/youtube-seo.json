@@ -1,0 +1,14 @@
+{
+  "name": "Beacon - YouTube SEO Optimizer",
+  "description": "> AI-powered YouTube SEO agent that optimizes titles, descriptions, tags, and thumbnails to maximize video discovery ...",
+  "language": "en",
+  "category": "marketing",
+  "tags": [
+    "marketing"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/marketing/youtube-seo",
+  "identifier": "agents/marketing/youtube-seo",
+  "author": "mergisi",
+  "license": "MIT"
+}

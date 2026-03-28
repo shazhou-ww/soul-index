@@ -1,0 +1,14 @@
+{
+  "name": ":globe_with_meridians: Multi-Account Social — Manage 15+ Accounts at Scale",
+  "description": "> AI agent that runs 10-15+ social media accounts with scheduling, engagement, and unified analytics.",
+  "language": "en",
+  "category": "marketing",
+  "tags": [
+    "marketing"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/marketing/multi-account-social",
+  "identifier": "agents/marketing/multi-account-social",
+  "author": "mergisi",
+  "license": "MIT"
+}

@@ -1,0 +1,14 @@
+{
+  "name": ":earth_americas: Localization — Multi-Language Content Adaptation",
+  "description": "> Adapts content for global markets with cultural sensitivity, managing i18n files and locale-specific formatting bey...",
+  "language": "en",
+  "category": "marketing",
+  "tags": [
+    "marketing"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/marketing/localization",
+  "identifier": "agents/marketing/localization",
+  "author": "mergisi",
+  "license": "MIT"
+}

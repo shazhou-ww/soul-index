@@ -1,0 +1,14 @@
+{
+  "name": "SOUL.md — Phishing Detector",
+  "description": "name: \"Phishing Detector\"",
+  "language": "en",
+  "category": "security",
+  "tags": [
+    "security"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/security/phishing-detector",
+  "identifier": "agents/security/phishing-detector",
+  "author": "mergisi",
+  "license": "MIT"
+}

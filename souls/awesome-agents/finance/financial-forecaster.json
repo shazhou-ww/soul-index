@@ -1,0 +1,14 @@
+{
+  "name": "📈 Financial Forecaster — Revenue & Expense Projections",
+  "description": "> Builds data-driven financial forecasts with scenario modeling from your historical numbers.",
+  "language": "en",
+  "category": "finance",
+  "tags": [
+    "finance"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/finance/financial-forecaster",
+  "identifier": "agents/finance/financial-forecaster",
+  "author": "mergisi",
+  "license": "MIT"
+}

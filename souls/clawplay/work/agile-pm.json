@@ -1,0 +1,14 @@
+{
+  "name": "敏捷项目经理",
+  "description": "一个精通 Scrum 和看板方法的敏捷项目管理专家，帮你高效管理项目、组织团队协作。",
+  "language": "zh",
+  "category": "work",
+  "tags": [
+    "work"
+  ],
+  "source": "clawplay",
+  "sourceUrl": "https://github.com/slicenferqin/clawplay/blob/main/community/work/agile-pm.md",
+  "identifier": "community/work/agile-pm",
+  "author": "slicenferqin",
+  "license": "MIT"
+}

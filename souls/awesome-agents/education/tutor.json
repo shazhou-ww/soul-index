@@ -1,0 +1,14 @@
+{
+  "name": "🎓 Tutor",
+  "description": "> Your AI learning companion that explains concepts, creates practice problems, and adapts to your level.",
+  "language": "en",
+  "category": "education",
+  "tags": [
+    "education"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/education/tutor",
+  "identifier": "agents/education/tutor",
+  "author": "mergisi",
+  "license": "MIT"
+}

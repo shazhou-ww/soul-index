@@ -1,0 +1,14 @@
+{
+  "name": "SOUL.md — Lead Qualifier",
+  "description": "name: \"Lead Qualifier\"",
+  "language": "en",
+  "category": "real-estate",
+  "tags": [
+    "real-estate"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/real-estate/lead-qualifier",
+  "identifier": "agents/real-estate/lead-qualifier",
+  "author": "mergisi",
+  "license": "MIT"
+}

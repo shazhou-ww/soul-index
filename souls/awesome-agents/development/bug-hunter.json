@@ -1,0 +1,14 @@
+{
+  "name": "🐛 Trace - The Bug Hunter",
+  "description": "> Your AI debugger that analyzes errors, finds root causes, and suggests fixes.",
+  "language": "en",
+  "category": "development",
+  "tags": [
+    "development"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/development/bug-hunter",
+  "identifier": "agents/development/bug-hunter",
+  "author": "mergisi",
+  "license": "MIT"
+}

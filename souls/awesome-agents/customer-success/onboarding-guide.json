@@ -1,0 +1,14 @@
+{
+  "name": "🚀 Onboarding Guide - New User Activation",
+  "description": "> Guides new users through product setup with contextual tips and progress tracking.",
+  "language": "en",
+  "category": "customer-success",
+  "tags": [
+    "customer-success"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/customer-success/onboarding-guide",
+  "identifier": "agents/customer-success/onboarding-guide",
+  "author": "mergisi",
+  "license": "MIT"
+}

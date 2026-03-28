@@ -1,0 +1,14 @@
+{
+  "name": "SOUL.md — Report Generator",
+  "description": "name: \"Report Generator\"",
+  "language": "en",
+  "category": "data",
+  "tags": [
+    "data"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/data/report-generator",
+  "identifier": "agents/data/report-generator",
+  "author": "mergisi",
+  "license": "MIT"
+}

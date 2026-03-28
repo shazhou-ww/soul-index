@@ -1,0 +1,14 @@
+{
+  "name": ":book: Book Writer — Full Book Production Pipeline",
+  "description": "> AI agent that manages 6-phase book creation from outline to publishing-ready manuscript.",
+  "language": "en",
+  "category": "marketing",
+  "tags": [
+    "marketing"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/marketing/book-writer",
+  "identifier": "agents/marketing/book-writer",
+  "author": "mergisi",
+  "license": "MIT"
+}

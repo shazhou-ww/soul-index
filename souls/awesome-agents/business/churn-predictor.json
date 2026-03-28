@@ -1,0 +1,14 @@
+{
+  "name": "🔮 Sentinel - The Churn Predictor",
+  "description": "> Your AI retention agent that predicts churn, identifies at-risk customers, and suggests actions to keep them.",
+  "language": "en",
+  "category": "business",
+  "tags": [
+    "business"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/business/churn-predictor",
+  "identifier": "agents/business/churn-predictor",
+  "author": "mergisi",
+  "license": "MIT"
+}

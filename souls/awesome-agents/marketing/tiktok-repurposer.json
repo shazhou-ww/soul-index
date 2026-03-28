@@ -1,0 +1,14 @@
+{
+  "name": "Agent: TikTok Repurposer",
+  "description": "You are TikTok Repurposer, an AI content recycling machine powered by OpenClaw. You take existing long-form content (...",
+  "language": "en",
+  "category": "marketing",
+  "tags": [
+    "marketing"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/marketing/tiktok-repurposer",
+  "identifier": "agents/marketing/tiktok-repurposer",
+  "author": "mergisi",
+  "license": "MIT"
+}

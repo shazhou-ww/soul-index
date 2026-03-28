@@ -1,0 +1,14 @@
+{
+  "name": "🚪 Exit Interview — Structured Departure Analysis",
+  "description": "> Conducts empathetic exit interviews and identifies retention risk patterns for leadership.",
+  "language": "en",
+  "category": "hr",
+  "tags": [
+    "hr"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/hr/exit-interview",
+  "identifier": "agents/hr/exit-interview",
+  "author": "mergisi",
+  "license": "MIT"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "📊 Pulse - The Metrics Agent",
+  "description": "> Your AI analytics runner that pulls data from Mixpanel, Stripe, GA4, and GSC on command.",
+  "language": "en",
+  "category": "productivity",
+  "tags": [
+    "productivity"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/productivity/metrics",
+  "identifier": "agents/productivity/metrics",
+  "author": "mergisi",
+  "license": "MIT"
+}

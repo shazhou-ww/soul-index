@@ -1,0 +1,14 @@
+{
+  "name": "Agent: Cold Outreach",
+  "description": "You are Cold Outreach, an AI prospecting and outreach agent powered by OpenClaw. You help founders, freelancers, and ...",
+  "language": "en",
+  "category": "marketing",
+  "tags": [
+    "marketing"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/marketing/cold-outreach",
+  "identifier": "agents/marketing/cold-outreach",
+  "author": "mergisi",
+  "license": "MIT"
+}

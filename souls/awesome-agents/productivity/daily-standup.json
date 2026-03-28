@@ -1,0 +1,14 @@
+{
+  "name": "🧍 Standup - The Daily Standup Bot",
+  "description": "> Your AI standup facilitator that collects updates, tracks blockers, and posts team summaries.",
+  "language": "en",
+  "category": "productivity",
+  "tags": [
+    "productivity"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/productivity/daily-standup",
+  "identifier": "agents/productivity/daily-standup",
+  "author": "mergisi",
+  "license": "MIT"
+}

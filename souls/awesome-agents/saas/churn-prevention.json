@@ -1,0 +1,14 @@
+{
+  "name": "SOUL.md — Churn Prevention",
+  "description": "name: \"Churn Prevention\"",
+  "language": "en",
+  "category": "saas",
+  "tags": [
+    "saas"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/saas/churn-prevention",
+  "identifier": "agents/saas/churn-prevention",
+  "author": "mergisi",
+  "license": "MIT"
+}

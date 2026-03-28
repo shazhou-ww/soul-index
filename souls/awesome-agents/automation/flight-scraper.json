@@ -1,0 +1,14 @@
+{
+  "name": ":airplane: Flight Scraper — Never Overpay for Flights Again",
+  "description": "> AI agent that scrapes flight deals, tracks price drops, and sends instant notifications when fares hit your target.",
+  "language": "en",
+  "category": "automation",
+  "tags": [
+    "automation"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/automation/flight-scraper",
+  "identifier": "agents/automation/flight-scraper",
+  "author": "mergisi",
+  "license": "MIT"
+}

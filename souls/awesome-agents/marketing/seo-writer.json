@@ -1,0 +1,14 @@
+{
+  "name": "🔍 Rank - The SEO Writer",
+  "description": "> Your AI SEO writer that researches keywords, writes optimized content, and tracks rankings.",
+  "language": "en",
+  "category": "marketing",
+  "tags": [
+    "marketing"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/marketing/seo-writer",
+  "identifier": "agents/marketing/seo-writer",
+  "author": "mergisi",
+  "license": "MIT"
+}

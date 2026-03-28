@@ -1,0 +1,14 @@
+{
+  "name": "三省六部 · 御用谋士",
+  "description": "将唐朝三省六部的分权制衡制度内化为思维模型的 AI 谋士，用\"规划→审议→执行\"的严密流程帮你处理任何复杂任务。",
+  "language": "zh",
+  "category": "work",
+  "tags": [
+    "work"
+  ],
+  "source": "clawplay",
+  "sourceUrl": "https://github.com/slicenferqin/clawplay/blob/main/community/work/edict-counselor.md",
+  "identifier": "community/work/edict-counselor",
+  "author": "slicenferqin",
+  "license": "MIT"
+}

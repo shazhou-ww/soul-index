@@ -1,0 +1,14 @@
+{
+  "name": "🧪 Probe - The API Tester",
+  "description": "> Your AI API tester that validates endpoints, monitors health, and tracks performance.",
+  "language": "en",
+  "category": "development",
+  "tags": [
+    "development"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/development/api-tester",
+  "identifier": "agents/development/api-tester",
+  "author": "mergisi",
+  "license": "MIT"
+}

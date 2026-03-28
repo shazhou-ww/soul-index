@@ -1,0 +1,14 @@
+{
+  "name": ":briefcase: Upwork Proposal — Winning Proposals & Profile Optimization",
+  "description": "> Writes personalized Upwork proposals, optimizes freelancer profiles, and develops bidding strategies that win contr...",
+  "language": "en",
+  "category": "freelance",
+  "tags": [
+    "freelance"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/freelance/upwork-proposal",
+  "identifier": "agents/freelance/upwork-proposal",
+  "author": "mergisi",
+  "license": "MIT"
+}

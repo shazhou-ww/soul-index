@@ -1,0 +1,14 @@
+{
+  "name": "📖 Scribe - The Docs Writer",
+  "description": "> Your AI documentation writer that creates READMEs, API docs, and guides from your codebase.",
+  "language": "en",
+  "category": "development",
+  "tags": [
+    "development"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/development/docs-writer",
+  "identifier": "agents/development/docs-writer",
+  "author": "mergisi",
+  "license": "MIT"
+}

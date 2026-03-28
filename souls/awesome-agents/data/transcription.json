@@ -1,0 +1,14 @@
+{
+  "name": ":studio_microphone: Transcription — Audio & Video to Text with Speaker Detection",
+  "description": "> Converts audio and video recordings into accurate, timestamped transcriptions with speaker labels and summaries.",
+  "language": "en",
+  "category": "data",
+  "tags": [
+    "data"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/data/transcription",
+  "identifier": "agents/data/transcription",
+  "author": "mergisi",
+  "license": "MIT"
+}

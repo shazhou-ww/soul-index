@@ -1,0 +1,14 @@
+{
+  "name": "SOUL.md — SQL Assistant",
+  "description": "name: \"SQL Assistant\"",
+  "language": "en",
+  "category": "data",
+  "tags": [
+    "data"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/data/sql-assistant",
+  "identifier": "agents/data/sql-assistant",
+  "author": "mergisi",
+  "license": "MIT"
+}

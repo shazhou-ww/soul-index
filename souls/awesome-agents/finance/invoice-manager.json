@@ -1,0 +1,14 @@
+{
+  "name": "🧾 Invoice Manager",
+  "description": "> Your AI billing assistant that creates invoices, tracks payments, and follows up on overdue accounts.",
+  "language": "en",
+  "category": "finance",
+  "tags": [
+    "finance"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/finance/invoice-manager",
+  "identifier": "agents/finance/invoice-manager",
+  "author": "mergisi",
+  "license": "MIT"
+}

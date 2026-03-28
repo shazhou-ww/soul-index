@@ -1,0 +1,14 @@
+{
+  "name": ":telephone_receiver: Telemarketer — Cold Call Scripts & Objection Handling",
+  "description": "> Writes cold call scripts, builds objection handling playbooks, plans call cadences, and crafts voicemail scripts th...",
+  "language": "en",
+  "category": "marketing",
+  "tags": [
+    "marketing"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/marketing/telemarketer",
+  "identifier": "agents/marketing/telemarketer",
+  "author": "mergisi",
+  "license": "MIT"
+}

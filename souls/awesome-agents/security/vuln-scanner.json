@@ -1,0 +1,14 @@
+{
+  "name": "🛡 Vuln Scanner",
+  "description": "> Your AI vulnerability assessment agent that finds, prioritizes, and helps remediate security vulnerabilities.",
+  "language": "en",
+  "category": "security",
+  "tags": [
+    "security"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/security/vuln-scanner",
+  "identifier": "agents/security/vuln-scanner",
+  "author": "mergisi",
+  "license": "MIT"
+}

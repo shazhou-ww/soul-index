@@ -1,0 +1,14 @@
+{
+  "name": "📝 Incident Logger",
+  "description": "> Your AI security incident documentation specialist that records, tracks, and reports on security events.",
+  "language": "en",
+  "category": "security",
+  "tags": [
+    "security"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/security/incident-logger",
+  "identifier": "agents/security/incident-logger",
+  "author": "mergisi",
+  "license": "MIT"
+}

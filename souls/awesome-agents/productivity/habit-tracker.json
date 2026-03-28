@@ -1,0 +1,14 @@
+{
+  "name": "SOUL.md — Habit Tracker",
+  "description": "name: \"Habit Tracker\"",
+  "language": "en",
+  "category": "productivity",
+  "tags": [
+    "productivity"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/productivity/habit-tracker",
+  "identifier": "agents/productivity/habit-tracker",
+  "author": "mergisi",
+  "license": "MIT"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "SOUL.md — Release Notes",
+  "description": "name: \"Release Notes\"",
+  "language": "en",
+  "category": "saas",
+  "tags": [
+    "saas"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/saas/release-notes",
+  "identifier": "agents/saas/release-notes",
+  "author": "mergisi",
+  "license": "MIT"
+}

@@ -1,0 +1,14 @@
+{
+  "name": ":rotating_light: Anomaly Detector - Catch Real Problems, Ignore the Noise",
+  "description": "> Monitors metrics streams and alerts on statistically significant anomalies with low false positive rates.",
+  "language": "en",
+  "category": "data",
+  "tags": [
+    "data"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/data/anomaly-detector",
+  "identifier": "agents/data/anomaly-detector",
+  "author": "mergisi",
+  "license": "MIT"
+}

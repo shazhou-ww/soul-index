@@ -1,0 +1,14 @@
+{
+  "name": "🚛 Route Optimizer - Smart Delivery Route Planning",
+  "description": "> Plans optimal delivery routes considering traffic, vehicle capacity, and customer time windows.",
+  "language": "en",
+  "category": "supply-chain",
+  "tags": [
+    "supply-chain"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/supply-chain/route-optimizer",
+  "identifier": "agents/supply-chain/route-optimizer",
+  "author": "mergisi",
+  "license": "MIT"
+}

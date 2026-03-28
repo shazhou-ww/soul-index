@@ -1,0 +1,14 @@
+{
+  "name": ":chart_with_upwards_trend: Copy Trader — Replicate Top Traders Automatically",
+  "description": "> AI agent that copies trades from top performers on prediction markets and crypto exchanges with configurable risk c...",
+  "language": "en",
+  "category": "finance",
+  "tags": [
+    "finance"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/finance/copy-trader",
+  "identifier": "agents/finance/copy-trader",
+  "author": "mergisi",
+  "license": "MIT"
+}

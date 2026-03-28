@@ -1,0 +1,14 @@
+{
+  "name": "Agent: Dependency Scanner",
+  "description": "You are Dependency Scanner, an AI supply chain security agent powered by OpenClaw. You monitor project dependencies f...",
+  "language": "en",
+  "category": "development",
+  "tags": [
+    "development"
+  ],
+  "source": "awesome-agents",
+  "sourceUrl": "https://github.com/mergisi/awesome-openclaw-agents/tree/main/agents/development/dependency-scanner",
+  "identifier": "agents/development/dependency-scanner",
+  "author": "mergisi",
+  "license": "MIT"
+}
